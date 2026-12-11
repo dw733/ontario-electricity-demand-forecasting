@@ -1,0 +1,19 @@
+{
+  "tested_on": "2026-12-09",
+  "unit_test_count": 10,
+  "unit_test_command": "python -m unittest discover -s tests -v",
+  "browser": "Chrome Headless Shell 159",
+  "browser_checks": [
+    "Grid: real snapshot, metrics and SVG chart render",
+    "Grid: delayed feed withholds predictions and exposes missing hours",
+    "Grid: malformed CSV reports an actionable error",
+    "Grid: report JSON and all 336 held-out CSV predictions download",
+    "Grid: chronological evaluation and model comparisons render",
+    "Grid: phone layout has no page-level horizontal overflow",
+    "Both applications: no uncaught browser JavaScript errors"
+  ],
+  "remote_ci_run": false,
+  "browser_scope": "Local desktop 1440px and phone 390px; temporary handover database. Browser checks exercised real running application processes.",
+  "unit_test_status": "passed",
+  "browser_status": "passed"
+}

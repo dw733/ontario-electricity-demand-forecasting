@@ -1,0 +1,14 @@
+{
+  "name": "IESO Hourly Demand Report, 2025",
+  "kind": "public_historical_data",
+  "source_url": "https://reports-public.ieso.ca/public/Demand/PUB_Demand_2025.csv",
+  "retrieved_on": "2026-12-09",
+  "file_name": "ontario_demand_2025.csv",
+  "sha256": "24d5dfabd8854b35acee4af186143d1835d7516c6e82f7ab8ae2797453d4d488",
+  "units": "MW",
+  "clock": "Date and Hour Ending labels retained as reported; no civil-time conversion",
+  "report_created_at": "2026-01-31 07:30:13",
+  "limitations": "Retrospective revised report, not a point-in-time forecast archive. Ontario-wide demand is not an individual OPG site load.",
+  "copyright_notice": "Copyright \u00a9 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO\u2019s website (www.ieso.ca)",
+  "terms_url": "https://www.ieso.ca/terms-of-use"
+}

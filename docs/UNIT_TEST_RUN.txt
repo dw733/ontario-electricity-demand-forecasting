@@ -1,0 +1,16 @@
+test_conflicting_duplicates_remove_the_entire_hour (test_grid.GridEvidenceTests.test_conflicting_duplicates_remove_the_entire_hour) ... ok
+test_duplicate_normalized_headers_cannot_silently_replace_demand (test_grid.GridEvidenceTests.test_duplicate_normalized_headers_cannot_silently_replace_demand) ... ok
+test_each_fault_blocks_release (test_grid.GridEvidenceTests.test_each_fault_blocks_release) ... ok
+test_future_readings_cannot_change_current_features (test_grid.GridEvidenceTests.test_future_readings_cannot_change_current_features) ... ok
+test_hour_ending_labels_keep_continuous_market_hours (test_grid.GridEvidenceTests.test_hour_ending_labels_keep_continuous_market_hours) ... ok
+test_identical_duplicate_is_collapsed_and_explained (test_grid.GridEvidenceTests.test_identical_duplicate_is_collapsed_and_explained) ... ok
+test_negative_nonfinite_and_invalid_hours_are_quarantined (test_grid.GridEvidenceTests.test_negative_nonfinite_and_invalid_hours_are_quarantined) ... ok
+test_public_snapshot_has_complete_recent_history (test_grid.GridEvidenceTests.test_public_snapshot_has_complete_recent_history) ... ok
+test_selection_calibration_and_test_are_disjoint (test_grid.GridEvidenceTests.test_selection_calibration_and_test_are_disjoint) ... ok
+test_selection_does_not_read_test_labels (test_grid.GridEvidenceTests.test_selection_does_not_read_test_labels) ... ok
+test_stress_test_does_not_change_the_original (test_grid.GridEvidenceTests.test_stress_test_does_not_change_the_original) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.932s
+
+OK

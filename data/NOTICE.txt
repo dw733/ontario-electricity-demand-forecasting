@@ -1,0 +1,4 @@
+Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO’s website (www.ieso.ca)
+Source: https://reports-public.ieso.ca/public/Demand/PUB_Demand_2025.csv
+Terms: https://www.ieso.ca/terms-of-use
+The MIT licence applies to project code, not IESO data.
