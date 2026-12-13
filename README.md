@@ -10,12 +10,6 @@ On the bundled 2025 report, the snapshot holds **8,759 readings** with one absen
 
 **What this demonstrates for a data role:** a release gate that can say no, a documented reason every time it does, and a result that reports where the model loses rather than only where it wins.
 
-## What the app does
-
-Grid Evidence checks an actual IESO hourly demand snapshot before releasing an analysis. A missing recent hour, conflicting duplicate, invalid reading or delayed feed stops the forecast. When the data passes, the app compares a Ridge model with previous-day and previous-week baselines using a chronological experiment.
-
-The bundled 2025 report contains **8,759 readings** and an absent observation at **2025-05-01 HE01**. The app reports the gap, leaves it missing and records its effect on coverage. It does not guess why it is absent.
-
 ## Start locally
 
 Use Python 3.11 or 3.12. No API key, paid service or database account is needed.
