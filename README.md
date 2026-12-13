@@ -2,7 +2,15 @@
 
 [![Project checks](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml)
 
-**An Ontario electricity forecast should come with its data problems attached.**
+## Why the check comes before the forecast
+
+An electricity forecast is only as good as the data behind it, so this project treats the data check as the product rather than a preliminary step. The app reads an actual IESO hourly demand snapshot and refuses to release a forecast when that snapshot has a problem: a missing recent hour, a conflicting duplicate, an invalid reading or a delayed feed.
+
+On the bundled 2025 report, the snapshot holds **8,759 readings** with one absent observation at **2025-05-01 HE01**. Rather than fill the gap, the app reports it, leaves it missing and records what it does to coverage. When the data does pass, the forecast is compared against previous-day and previous-week baselines on a chronological split.
+
+**What this demonstrates for a data role:** a release gate that can say no, a documented reason every time it does, and a result that reports where the model loses rather than only where it wins.
+
+## What the app does
 
 Grid Evidence checks an actual IESO hourly demand snapshot before releasing an analysis. A missing recent hour, conflicting duplicate, invalid reading or delayed feed stops the forecast. When the data passes, the app compares a Ridge model with previous-day and previous-week baselines using a chronological experiment.
 
@@ -66,7 +74,7 @@ The complete reproducible output is in [docs/benchmark.json](docs/benchmark.json
 | Previous week | 964.32 | 1,145.65 | 703.00 |
 | Selected Ridge | 712.29 | 874.79 | 825.45 |
 
-Ridge lowers average absolute error by about **3.3%** relative to the previous-day baseline on this split. The simple baselines perform better on the high-demand subset. The nominal 90% calibration band covers **82.44%** of final test observations. These tradeoffs are part of the result, rather than numbers hidden behind an overall score. The benchmark records the subset size and its training-derived threshold.
+Read the two results together. Ridge lowers average absolute error by about **3.3%** against the previous-day baseline, and the simple baselines do better on the high-demand subset, so the model is not the better choice everywhere: it wins on average error and loses on high-demand hours. The measured band coverage of **82.44%** against a nominal 90% is reported for the same reason. A single overall score would hide both disagreements. The benchmark records the subset size and its training-derived threshold.
 
 The next-day panel is a continuation of the historical snapshot using the same frozen evaluated model. It is not a live Ontario forecast. The data describes Ontario-wide demand, not demand or operating capacity at an OPG site.
 
