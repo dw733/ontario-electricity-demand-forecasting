@@ -1,6 +1,6 @@
 # Ontario Electricity Demand Forecasting
 
-Student learning project with assisted development. I’m involved in developing the project and am continuing to review the implementation while learning and applying data validation and time-ordered forecasting.
+Student learning project developed with help from AI coding agents. I’m involved in developing the project and am continuing to review the implementation while learning and applying data validation and time-ordered forecasting.
 
 [![Project checks](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml)
 
