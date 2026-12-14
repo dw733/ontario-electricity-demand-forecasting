@@ -2,7 +2,7 @@
 
 Student learning project.
 
-AI assistance.
+I used AI assistance when I ran into problems or gaps in my knowledge.
 
 [![Project checks](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml)
 
