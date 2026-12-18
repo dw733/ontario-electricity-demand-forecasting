@@ -2,9 +2,11 @@
 
 Which model would I trust on a high-demand day? Across **17,541 evaluation hours**, boosted trees averaged 670 MW of absolute error. On the 2,779 peak hours, yesterday’s demand did better at 886 MW versus 1,075 MW. The trees underpredicted those peaks by 863 MW on average.
 
-[Download the interactive demo](https://github.com/dw733/ontario-electricity-demand-forecasting/raw/refs/heads/main/explore.html) · Open the saved HTML file in a browser.
+[**Compare the forecasts**](https://dw733.github.io/applied-data-science-portfolio/electricity.html) · [Download HTML](https://github.com/dw733/ontario-electricity-demand-forecasting/raw/refs/heads/main/explore.html)
 
 ![Ontario electricity demand forecasting interactive preview](preview.png)
+
+Select a quarter in the demo to see how much error the trees added or removed compared with repeating yesterday’s demand.
 
 The [quarterly study](seasons.json) uses 26,303 IESO readings from 2023–25. Models refit each quarter from 2024 onward using earlier quarters. The tree model with temperature averaged 682 MW overall. A two-day lag keeps temperature observations in the past. Toronto is only one weather station proxy for a province. Historical revisions limit what this says about real-time performance.
 
