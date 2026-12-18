@@ -1,12 +1,18 @@
-# Ontario Electricity Demand Forecasting
+# Ontario electricity demand forecasting
 
-Student learning project.
+Which model would I trust on a high-demand day? Across **17,541 evaluation hours**, boosted trees averaged 670 MW of absolute error. On the 2,779 peak hours, yesterday’s demand did better at 886 MW versus 1,075 MW. The trees underpredicted those peaks by 863 MW on average.
 
-I used AI assistance when I ran into problems or gaps in my knowledge.
+[Download the interactive demo](https://github.com/dw733/ontario-electricity-demand-forecasting/raw/refs/heads/main/explore.html) · Open the saved HTML file in a browser.
+
+![Ontario electricity demand forecasting interactive preview](preview.png)
+
+The [quarterly study](seasons.json) uses 26,303 IESO readings from 2023–25. Models refit each quarter from 2024 onward using earlier quarters. The tree model with temperature averaged 682 MW overall. A two-day lag keeps temperature observations in the past. Toronto is only one weather station proxy for a province. Historical revisions limit what this says about real-time performance.
+
+Run `python seasons.py` to retrieve earlier [IESO annual reports](https://reports-public.ieso.ca/public/Demand/) and [Open-Meteo historical weather](https://open-meteo.com/) and rebuild the metrics. Weather attribution [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original 2025 app below also checks that every required previous-week reading is available.
 
 [![Project checks](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-electricity-demand-forecasting/actions/workflows/tests.yml)
 
-## Why the check comes before the forecast
+## Original 2025 forecast and data checks
 
 An electricity forecast is only as good as the data behind it, so this project treats the data check as the product rather than a preliminary step. The app reads an actual IESO hourly demand snapshot and refuses to release a forecast when that snapshot has a problem: a missing recent hour, a conflicting duplicate, an invalid reading or a delayed feed.
 
@@ -103,3 +109,5 @@ Copyright © 2004-2026 Independent Electricity System Operator, all rights reser
 Data is governed by the [IESO terms](https://www.ieso.ca/terms-of-use), not the project's code licence. Report values may include revisions published after the original delivery date. This is a retrospective analysis, not a point-in-time archive. It is an independent student portfolio project, with no OPG or IESO affiliation or endorsement.
 
 [Verification record](docs/VERIFICATION.md)
+
+Independent project. AI assistance used for development and documentation.

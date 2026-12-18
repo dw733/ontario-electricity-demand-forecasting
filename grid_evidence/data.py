@@ -105,6 +105,8 @@ def audit(series, issues, row_count, as_of):
                        for stamp in historical_gaps]
     lag = max(0, (as_of - (last + timedelta(hours=1))).total_seconds() / 3600)
     reasons = []
+    if any(as_of + timedelta(hours=h-168) not in series for h in range(24)):
+        reasons.append("Missing previous-week readings required for the next 24 hours.")
     if lag > 0:
         reasons.append(f'Feed is {lag:g} hours behind the analysis clock.')
     if missing:

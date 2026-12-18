@@ -96,3 +96,10 @@ class GridEvidenceTests(unittest.TestCase):
 
 if __name__=='__main__':
     unittest.main()
+
+class ForecastInputs(unittest.TestCase):
+    def test_lag_gap_blocks_an_otherwise_complete_feed(self):
+        series,issues,n=read_demand(DEFAULT_TEXT)
+        end=max(series)+timedelta(hours=1)
+        del series[end-timedelta(days=7)]
+        self.assertFalse(audit(series,issues,n,end)['ready'])
